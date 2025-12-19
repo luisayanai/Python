@@ -1,0 +1,12 @@
+# Ignorar arquivos de sistema e cache
+__pycache__
+.ipynb_checkpoints
+.DS_Store
+
+# Ignorar dados pesados (CSV e Excel)
+*.csv
+*.xlsx
+*.xls
+
+# Se quiser ignorar a pasta inteira do dataset gigante:
+#Hashtag Treinamentos/analise de dados/Exercícios/Brazil Exports Dataset/
